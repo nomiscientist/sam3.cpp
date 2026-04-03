@@ -15,6 +15,7 @@ Usage:
         --ftype 1
 """
 
+import utils.session
 import argparse
 import struct
 import sys

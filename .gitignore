@@ -20,7 +20,6 @@ Thumbs.db
 __pycache__
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -36,3 +35,5 @@ raw_weights/
 
 # Test data
 data/
+config.bat
+node_modules
